@@ -1,0 +1,22 @@
+# Models and datasets (too large for git, see dataset/README.md)
+*.h5
+*.keras
+*.tflite
+dataset/Dataset/
+dataset/*.zip
+
+# MATLAB / Simulink build cache
+*.slxc
+*.asv
+slprj/
+simulation/results/
+
+# SolidWorks lock and backup files
+~$*
+*.SLDBAK
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
